@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+data.txt
+copy_test.txt
+test/
+img/
+.vscode/
